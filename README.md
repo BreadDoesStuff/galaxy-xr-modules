@@ -35,7 +35,7 @@ Streams all **13 physical headset cameras** as MJPEG over HTTP on port 8080 (`ht
 ### * [Galaxy XR Mic Gain Boost (`gxr-mic-gain-boost`)](modules/gxr-mic-gain-boost/README.md)
 +15 dB mic gain only while Virtual Desktop records (VOICE_PERFORMANCE source). Event-driven, no polling. Screen recording / other apps alone are untouched. MODE in config.conf.
 * Needs more testing.
-<<<<<<< Updated upstream
+
 =======
 
 ## Building (cross-platform)
@@ -64,4 +64,3 @@ python3 modules/gxr-performance-optimizer/src/analyze.py  # analyze a profile.lo
 The Java-based module builds need a JDK 11+ (`javac`/`java` on PATH or
 `JAVA_HOME`) plus either `r8.jar`/`d8.jar` or the Android SDK; `gxr-xrcam`
 additionally needs the Android NDK (`NDK` / `ANDROID_NDK_HOME`).
->>>>>>> Stashed changes
