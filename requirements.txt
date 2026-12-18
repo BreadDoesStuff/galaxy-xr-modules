@@ -1,0 +1,10 @@
+# Galaxy XR Modules — Python dependencies.
+#
+# All build/analysis scripts currently use only the Python standard library,
+# so this file is intentionally empty. It exists so a virtualenv can still be
+# created and future third-party dependencies can be added here.
+#
+#   Linux/macOS:  scripts/venv-setup.sh
+#   Windows:      scripts\venv-setup.bat
+#
+# (Add any pip packages below this line as needed.)

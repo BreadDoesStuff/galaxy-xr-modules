@@ -4,8 +4,12 @@ INSTRUCTIONS.MD
 PROGRESS.MD
 
 built/
-reference/
-update-hashes.ps1
+_ignore/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
 
 *.zip
 out/
